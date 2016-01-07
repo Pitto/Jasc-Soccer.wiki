@@ -90,6 +90,7 @@ Jasc has a basilar form of AI, based upon tactic and pre-computed player's behav
 **The behaviour has effect on the action that a player performs when has the ball**.
 There's a behaviour's pre-computed table ("_data/bhv.dat") based on the tile (from 0 to 35) where the player is over. For example, if the is in the X tile, has a choice of action to perform based upon a percentage (for example 15% pass to other player; 20% shoot on goal; 15% go ahead... and so on). At this moment –for debugging- some actions are disabled.
 If the player shoots on goal another function returns the best angle of shoot based upon player's position, goalkeeper's position, and net's position.
+Is available a behaviour editor… but it's still in beta.
 
 ### How does tactic works?
 The tactic involves the way a player move himself when he is without ball. There are 10 slot of tactic, by default there are these modules: 442, 433, 352, 532, 424, 451, 541, SWEEP, DEFEND, ATTACK. Each tactic slot is saved on a plain txt file. Tactic are stored in plain text files into the “/_data” path with "*.tac" extension. The easyer way to modify it is using the Tactic Editor of the game.
