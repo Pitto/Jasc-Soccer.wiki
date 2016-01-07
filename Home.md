@@ -90,17 +90,17 @@ All data (teams, players, tactics, behaviour) are stored in plain text files int
 **I wish to know more about data structures of this game…**
 You’re really a brave! 
 
-> Team data: stored into "list_teams.team"
+**Team data: **stored into "list_teams.team"
 
-every line has this structure:
-* TEAM_NUMBER_000,
-* TEAM_NAME,
-* SHIRT COLOR (Hex),
-* PANTS COLOR (Hex),
-* SOCKS COLOR(Hex),
-* OVERLAY COLOR (Hex),
-* TACTIC SLOT,
-* KIT TYPE 
+> every line has this structure:
+> * TEAM_NUMBER_000,
+> * TEAM_NAME,
+> * SHIRT COLOR (Hex),
+> * PANTS COLOR (Hex),
+> * SOCKS COLOR(Hex),
+> * OVERLAY COLOR (Hex),
+> * TACTIC SLOT,
+> * KIT TYPE 
 001,Juvintus,&hFFFFFF,&h000000,&FFFFFF,&h000000,0,1
 
 
