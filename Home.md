@@ -77,6 +77,9 @@ Along the match it is possible to show some useful debug informations.
 I will explain it later.
 
 **How may I change resolution?**
+Screensize selector: until now could be changed only at compile time from const.bi file:
+`const SCREEN_W as Integer = 640`
+`const SCREEN_H as Integer = 480`
 
 **How may I add a custom kit?**
 
