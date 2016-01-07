@@ -87,4 +87,4 @@ All data (teams, players, tactics, behaviour) are stored in plain text files int
 **I wish to know more about data structures of this game…**
 You’re really a brave! 
 
-If you read until here it means that you wish to understand better in order contribute to this project - **thanks**! It could mean also you have too much spare-time._ If it’s so, go outside and play real football :)_
+If you read until here it means that you wish to understand better in order contribute to this project - **thanks**! It could mean also you have too much spare-time._ If it’s so, go outside and play real football :) _
