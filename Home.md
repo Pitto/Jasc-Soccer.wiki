@@ -9,31 +9,31 @@ Create a clone doesn’t means copy or reuse original data or code of Sensible S
 Someone asked me to create a user guide to explain game features. It’s a good idea.
 
 So, here’s a little
-User Guide
+## User Guide
 I hope to not be boring...
 
-Main Menu
+**Main Menu**
 From main menu it’s possible to select various thinghs such:
-two teams for the match
-game lenght (mins: 3, 5, 7, 10)
-pitch type
-tactic editor
-team editor (of the firt selected team)
-behaviour editor
+* two teams for the match
+* game lenght (mins: 3, 5, 7, 10)
+* pitch type
+* tactic editor
+* team editor (of the firt selected team)
+* behaviour editor
 
 Use arrow keys to navigate the menu and Enter key to select a section.
 
-Teams
+### Teams
 Are available various teams with 16 player each. Every player has personal skill values in fields like precision, stamina, speed and so on. It’s possible to edit these teams - see Team editor
 
-Team editor
+### ## Team editor
 Team editor allows to edit the first team selected. It’s possible to customize name, skin, and player skill in variour fields. The player’s value is dinamically calculated (maximum allowed 15M - like in SWOS). Use arrow key to navigate, enter to select a value and:
 if you are editing a name, press BACKSPACE to delete the name and type it, then press Enter again
 if you are editing a value, use arrow key to increase/decrease (UP DOWN +-10 / LEFT/RIGHT +-1), then press Enter again
 if you are editing the skin, use arrow key to select a skin and press Enter again
 Dont’ forget to press CONTROL+S to save and back to Main menu
 
-Tactic Editor
+### Tactic Editor
 O yeah! It’s possible to customize tactics. There are 10 tactic slot available. In other words there are 36 ball position and 256 player position along the playfield. For example if the ball is in 18th position (almost the middle) then the Y player should be in the 240th position.
 Use arrow key to move the ball along the playfield, mouse wheel to select a player, and mouse & click to select a player position.
 Use key from 0-9 to select a tactic slot to edit.
@@ -41,10 +41,10 @@ It is possible to copy & paste the whole team position (CTRL + C, CTRL + V).
 It’s possible to save pressing CTRL + S.
 Tactic name is not editable yet.
 
-Behaviour Editor
+### Behaviour Editor
 This section edits the behaviour of CPU’s controlled player while in ball possession - See Developer Guide Section for further informations
 
-Gameplay
+### Gameplay
 It is possible to play against the PC or simply watch a match. Player vs. Player is not supported yet.
 
 Aftertouch: after kicking the ball is possible to bend it turning a little the kick direction 
@@ -63,10 +63,9 @@ Keyboard control: Arrow keys & RIGHT CONTROL Key to perform actions such kicking
 
 Joystick control: if the joystick is connected and recognized it could be selected via the main menu. Analogue control is supported.
 
-And... last but not least
-Developer Guide
-If you are brave enough to fight against
-my spaghetti code...
+_And... last but not least_
+# Developer Guide
+_If you are brave enough to fight against my spaghetti code..._
 
 Debug options
 Along the match it is possible to show some useful debug informations. Press “D” key to enter debug mode. There are 10 levels of debug mode with even further displayed informations, press again “D” key to show these informations.
