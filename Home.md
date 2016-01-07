@@ -141,4 +141,4 @@ Stored into "pitch.dat". Every line has this structure:
 > * Ball bounce ratio
 > * Ball friction ratio
 
-If you read until here it means that you wish to understand better in order contribute to this project - **thanks**! It could mean also you have too much spare-time._ If it’s so, go outside and play real football :) _
+If you read until here it means that you wish to understand better in order contribute to this project - **thanks**! It could mean also you have too much spare-time. If it’s so, go outside and play real football :)
