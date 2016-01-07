@@ -26,7 +26,7 @@ Use arrow keys to navigate the menu and Enter key to select a section.
 ### Teams
 Are available various teams with 16 player each. Every player has personal skill values in fields like precision, stamina, speed and so on. It’s possible to edit these teams - see Team editor
 
-### ## Team editor
+### Team editor
 Team editor allows to edit the first team selected. It’s possible to customize name, skin, and player skill in variour fields. The player’s value is dinamically calculated (maximum allowed 15M - like in SWOS). Use arrow key to navigate, enter to select a value and:
 if you are editing a name, press BACKSPACE to delete the name and type it, then press Enter again
 if you are editing a value, use arrow key to increase/decrease (UP DOWN +-10 / LEFT/RIGHT +-1), then press Enter again
@@ -47,44 +47,44 @@ This section edits the behaviour of CPU’s controlled player while in ball poss
 ### Gameplay
 It is possible to play against the PC or simply watch a match. Player vs. Player is not supported yet.
 
-Aftertouch: after kicking the ball is possible to bend it turning a little the kick direction 
+**Aftertouch: **after kicking the ball is possible to bend it turning a little the kick direction 
 
 During the match it is possible to change on-the-fly both tactic & formation:
 
-Press “F” Key to change formation, formation menu will appear. Use arrow keys & Enter to swap player positions. Substitutions not allowed yet. Like in 1905.
+Press “**F**” Key to change formation, formation menu will appear. Use arrow keys & Enter to swap player positions. Substitutions not allowed yet. Like in 1905.
 
-Press “T” Key to change tactic, tactic menu will appear. Use arrow keys & Enter to select a tactic. 
+Press “**T**” Key to change tactic, tactic menu will appear. Use arrow keys & Enter to select a tactic. 
 
-Press “ESC” to exit from the match
+Press “**ESC**” to exit from the match
 
 User input while in game (only one button to perform all actions like in SWOS):
 
-Keyboard control: Arrow keys & RIGHT CONTROL Key to perform actions such kicking, heading, sliding.
+**Keyboard control**: Arrow keys & RIGHT CONTROL Key to perform actions such kicking, heading, sliding.
 
-Joystick control: if the joystick is connected and recognized it could be selected via the main menu. Analogue control is supported.
+**Joystick control**: if the joystick is connected and recognized it could be selected via the main menu. Analogue control is supported.
 
 _And... last but not least_
 # Developer Guide
 _If you are brave enough to fight against my spaghetti code..._
 
-Debug options
+**Debug options**
 Along the match it is possible to show some useful debug informations. Press “D” key to enter debug mode. There are 10 levels of debug mode with even further displayed informations, press again “D” key to show these informations.
 
-How may I add a team?
+**How may I add a team?**
 I will explain it later.
 
-How may I change resolution?
+**How may I change resolution?**
 
-How may I add a custom kit?
+**How may I add a custom kit?**
 
-How does the player’s behaviour works?
+**How does the player’s behaviour works?**
 
-How does tactic works?
+**How does tactic works?**
 
-Where data are stored?
+**Where data are stored?**
 All data (teams, players, tactics, behaviour) are stored in plain text files into the “/data” path.
 
-I wish to know more about data structures of this game…
+**I wish to know more about data structures of this game…**
 You’re really a brave! 
 
-If you read until here it means that you wish to understand better in order contribute to this project - thanks! It could mean also you have too much spare-time. If it’s so, go outside and play real football :)
+If you read until here it means that you wish to understand better in order contribute to this project - **thanks**! It could mean also you have too much spare-time._ If it’s so, go outside and play real football :)_
