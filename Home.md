@@ -2,7 +2,7 @@
 
 Jasc means Just Another Sensi Clone, it’s a football simulation written in FreeBasic language.
 
-The goal of this project is to create a free clone of Sensible Soccer with a similar graphical-feel and ball control.
+The goal of this project is to create a free clone of Sensible Soccer with a similar graphical-feel and ball control. The sofwtare is released under the terms of GPL license.
 
 Create a clone doesn’t means copy or reuse original data or code of Sensible Soccer. Everything is done from the beginning, even the sprites (totally handmade - no pixel recycling). To be honest, the stadium sprites are partially inspired to Yoda Soccer stadium in order to honour this game.
 
@@ -63,6 +63,8 @@ User input while in game (only one button to perform all actions like in SWOS):
 
 > **Joystick control**: if the joystick is connected and recognized it could be selected via the main menu. Analogue control is supported.
 
+***
+
 _And... last but not least_
 # Developer Guide
 _If you are brave enough to fight against my spaghetti code..._
@@ -87,5 +89,19 @@ All data (teams, players, tactics, behaviour) are stored in plain text files int
 
 **I wish to know more about data structures of this game…**
 You’re really a brave! 
+
+> Team data: stored into "list_teams.team"
+
+every line has this structure:
+* TEAM_NUMBER_000,
+* TEAM_NAME,
+* SHIRT COLOR (Hex),
+* PANTS COLOR (Hex),
+* SOCKS COLOR(Hex),
+* OVERLAY COLOR (Hex),
+* TACTIC SLOT,
+* KIT TYPE 
+001,Juvintus,&hFFFFFF,&h000000,&FFFFFF,&h000000,0,1
+
 
 If you read until here it means that you wish to understand better in order contribute to this project - **thanks**! It could mean also you have too much spare-time._ If it’s so, go outside and play real football :) _
