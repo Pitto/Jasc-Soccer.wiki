@@ -72,8 +72,9 @@ _If you are brave enough to fight against my spaghetti code..._
 ### Debug options
 Along the match it is possible to show some useful debug informations.
 > Press “D” key to enter debug mode. There are 10 levels of debug mode with even further displayed informations, press again “D” key to show these informations.
+> While in debug mode the user can press** keys 0-7 **to simulate some Match_Events
 
-### H ow may I add a team?
+### How may I add a team?
 I will explain it later.
 
 ### How may I change resolution?
@@ -91,7 +92,7 @@ There's a behaviour's pre-computed table ("_data/bhv.dat") based on the tile (fr
 If the player shoots on goal another function returns the best angle of shoot based upon player's position, goalkeeper's position, and net's position.
 
 ### How does tactic works?
-The tactic involves the way a player move himself when he is without ball.
+The tactic involves the way a player move himself when he is without ball. There are 10 slot of tactic, by default there are these modules: 442, 433, 352, 532, 424, 451, 541, SWEEP, DEFEND, ATTACK. Each tactic slot is saved on a plain txt file. Tactic are stored in plain text files into the “/_data” path with "*.tac" extension. The easyer way to modify it is using the Tactic Editor of the game.
 
 ### Where data are stored?
 All data (teams, players, tactics, behaviour) are stored in plain text files into the “/_data” path.
@@ -99,9 +100,9 @@ All data (teams, players, tactics, behaviour) are stored in plain text files int
 ## I wish to know more about data structures of this game…
 You’re really a brave! 
 
-### Team data: stored into "list_teams.team"
+### Team data
+Stored into "list_teams.team". Every line has this structure:
 
-Every line has this structure:
 > * TEAM_NUMBER_000,
 > * TEAM_NAME,
 > * SHIRT COLOR (Hex),
@@ -113,9 +114,9 @@ Every line has this structure:
 
 001, Juvintus, &hFFFFFF, &h000000, &hFFFFFF, &h000000, 0, 1
 
-### Player data: stored into "NUMER_WITH_3_ZEROFILL.team.csv"
+### Player data
+Stored into "NUMER_WITH_3_ZEROFILL.team.csv". Every line has this structure:
 
-Every line has this structure:
 > * Player number,
 > * Role,
 > * Name (max 32 chars),
@@ -129,5 +130,11 @@ Every line has this structure:
 > * Precision (0-100) - _available but not implemented in game yet_
 
 7,"M","Cleadou Merchosou",1,72,95,86,50,35,20,96
+
+### Pitch data
+Stored into "pitch.dat". Every line has this structure:
+> * name
+> * Ball bounce ratio
+> * Ball friction ratio
 
 If you read until here it means that you wish to understand better in order contribute to this project - **thanks**! It could mean also you have too much spare-time._ If it’s so, go outside and play real football :) _
