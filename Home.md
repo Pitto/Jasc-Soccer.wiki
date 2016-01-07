@@ -102,7 +102,23 @@ You’re really a brave!
 > * TACTIC SLOT,
 > * KIT TYPE
 
-001,Juvintus,&hFFFFFF,&h000000,&FFFFFF,&h000000,0,1
+001, Juvintus, &hFFFFFF, &h000000, &hFFFFFF, &h000000, 0, 1
 
+**Player data:** stored into "NUMER_WITH_3_ZEROFILL.team.csv"
+
+> every line has this structure:
+> * Player number,
+> * Role,
+> * Name (max 32 chars),
+> * skin (1 - white skin / black hair, 2 brown skin / black hair, 3 white skin / yellow hair),
+> * SPEED (0-100)
+> * STAMINA (0-100) - _available but not implemented in game yet_
+> * Kicking Power (0-100) 
+> * Heading Power (0-100) - _available but not implemented in game yet_
+> * Tackle Power (0-100) - _available but not implemented in game yet_
+> * Goalkeeping Power (0-100) - _available but not implemented in game yet_
+> * Precision (0-100) - _available but not implemented in game yet_
+
+7,"M","Cleadou Merchosou",1,72,95,86,50,35,20,96
 
 If you read until here it means that you wish to understand better in order contribute to this project - **thanks**! It could mean also you have too much spare-time._ If it’s so, go outside and play real football :) _
