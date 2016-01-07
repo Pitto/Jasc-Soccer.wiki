@@ -59,9 +59,9 @@ Press “**ESC**” to exit from the match
 
 User input while in game (only one button to perform all actions like in SWOS):
 
-**Keyboard control**: Arrow keys & RIGHT CONTROL Key to perform actions such kicking, heading, sliding.
+> **Keyboard control**: Arrow keys & RIGHT CONTROL Key to perform actions such kicking, heading, sliding.
 
-**Joystick control**: if the joystick is connected and recognized it could be selected via the main menu. Analogue control is supported.
+> **Joystick control**: if the joystick is connected and recognized it could be selected via the main menu. Analogue control is supported.
 
 _And... last but not least_
 # Developer Guide
