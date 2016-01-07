@@ -73,36 +73,35 @@ _If you are brave enough to fight against my spaghetti code..._
 Along the match it is possible to show some useful debug informations.
 > Press “D” key to enter debug mode. There are 10 levels of debug mode with even further displayed informations, press again “D” key to show these informations.
 
-**How may I add a team?**
+### H ow may I add a team?
 I will explain it later.
 
-**How may I change resolution?**
+### How may I change resolution?
 Screensize selector: until now could be changed only at compile time from const.bi file:
 > const SCREEN_W as Integer = 640
 > const SCREEN_H as Integer = 480
 
-**How may I add a custom kit?**
+### How may I add a custom kit?
 I will explain it later.
 
-**How does the player’s behaviour works?**
+### How does the player’s behaviour works?
 Jasc has a basilar form of AI, based upon tactic and pre-computed player's behaviour.
 **The behaviour has effect on the action that a player performs when has the ball**.
 There's a behaviour's pre-computed table ("_data/bhv.dat") based on the tile (from 0 to 35) where the player is over. For example, if the is in the X tile, has a choice of action to perform based upon a percentage (for example 15% pass to other player; 20% shoot on goal; 15% go ahead... and so on). At this moment –for debugging- some actions are disabled.
 If the player shoots on goal another function returns the best angle of shoot based upon player's position, goalkeeper's position, and net's position.
 
-**How does tactic works?**
+### How does tactic works?
 The tactic involves the way a player move himself when he is without ball.
 
-
-**Where data are stored?**
+### Where data are stored?
 All data (teams, players, tactics, behaviour) are stored in plain text files into the “/_data” path.
 
-**I wish to know more about data structures of this game…**
+## I wish to know more about data structures of this game…
 You’re really a brave! 
 
-**Team data:** stored into "list_teams.team"
+### Team data: stored into "list_teams.team"
 
-> every line has this structure:
+Every line has this structure:
 > * TEAM_NUMBER_000,
 > * TEAM_NAME,
 > * SHIRT COLOR (Hex),
@@ -114,9 +113,9 @@ You’re really a brave!
 
 001, Juvintus, &hFFFFFF, &h000000, &hFFFFFF, &h000000, 0, 1
 
-**Player data:** stored into "NUMER_WITH_3_ZEROFILL.team.csv"
+### Player data: stored into "NUMER_WITH_3_ZEROFILL.team.csv"
 
-> every line has this structure:
+Every line has this structure:
 > * Player number,
 > * Role,
 > * Name (max 32 chars),
