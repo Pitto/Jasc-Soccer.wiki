@@ -1,10 +1,10 @@
 # Jasc Soccer User Guide
 
-Jasc means Just Another Sensi Clone, it’s a football simulation written in FreeBasic language.
+Jasc means **Just Another Sensi Clone**, it’s a football simulation written in FreeBasic language.
 
-The goal of this project is to create a free clone of Sensible Soccer with a similar graphical-feel and ball control. The sofwtare is released under the terms of GPL license.
+The goal of this project is to create a **free clone of Sensible Soccer** with a similar graphical-feel and ball control. The sofwtare is released under the terms of GPL license.
 
-Create a clone doesn’t means copy or reuse original data or code of Sensible Soccer. Everything is done from the beginning, even the sprites (totally handmade - no pixel recycling). To be honest, the stadium sprites are partially inspired to Yoda Soccer stadium in order to honour this game.
+> Create a clone doesn’t means copy or reuse original data or code of Sensible Soccer. Everything is done from the beginning, even the sprites (totally handmade - no pixel recycling). To be honest, the stadium sprites are partially inspired to Yoda Soccer stadium in order to honour this game.
 
 Someone asked me to create a user guide to explain game features. It’s a good idea.
 
