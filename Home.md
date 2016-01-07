@@ -82,7 +82,14 @@ I will explain it later.
 
 **How does the player’s behaviour works?**
 
+Jasc has a basilar form of AI, based upon tactic and pre-computed player's behaviour.
+**The behaviour has effect on the action that a player performs when has the ball**.
+There's a behaviour's pre-computed table ("_data/bhv.dat") based on the tile (from 0 to 35) where the player is over. For example, if the is in the X tile, has a choice of action to perform based upon a percentage (for example 15% pass to other player; 20% shoot on goal; 15% go ahead... and so on). At this moment –for debugging- some actions are disabled.
+If the player shoots on goal another function returns the best angle of shoot based upon player's position, goalkeeper's position, and net's position.
+
 **How does tactic works?**
+The tactic involves the way a player move himself when he is without ball.
+
 
 **Where data are stored?**
 All data (teams, players, tactics, behaviour) are stored in plain text files into the “/_data” path.
