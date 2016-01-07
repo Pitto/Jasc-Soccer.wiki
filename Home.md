@@ -36,9 +36,9 @@ Dont’ forget to press CONTROL+S to save and back to Main menu
 ### Tactic Editor
 O yeah! It’s possible to customize tactics. There are 10 tactic slot available. In other words there are 36 ball position and 256 player position along the playfield. For example if the ball is in 18th position (almost the middle) then the Y player should be in the 240th position.
 Use arrow key to move the ball along the playfield, mouse wheel to select a player, and mouse & click to select a player position.
-Use key from 0-9 to select a tactic slot to edit.
-It is possible to copy & paste the whole team position (CTRL + C, CTRL + V).
-It’s possible to save pressing CTRL + S.
+> Use key from 0-9 to select a tactic slot to edit.
+> It is possible to copy & paste the whole team position (CTRL + C, CTRL + V).
+> It’s possible to save pressing CTRL + S (current tactic); CTRL + A (all tactics).
 Tactic name is not editable yet.
 
 ### Behaviour Editor
