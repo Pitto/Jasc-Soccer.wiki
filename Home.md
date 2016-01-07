@@ -51,11 +51,11 @@ It is possible to play against the PC or simply watch a match. Player vs. Player
 
 During the match it is possible to change on-the-fly both tactic & formation:
 
-Press “**F**” Key to change formation, formation menu will appear. Use arrow keys & Enter to swap player positions. Substitutions not allowed yet. Like in 1905.
+> Press “**F**” Key to change formation, formation menu will appear. Use arrow keys & Enter to swap player positions. Substitutions not allowed yet. Like in 1905.
 
-Press “**T**” Key to change tactic, tactic menu will appear. Use arrow keys & Enter to select a tactic. 
+> Press “**T**” Key to change tactic, tactic menu will appear. Use arrow keys & Enter to select a tactic. 
 
-Press “**ESC**” to exit from the match
+> Press “**ESC**” to exit from the match
 
 User input while in game (only one button to perform all actions like in SWOS):
 
@@ -68,7 +68,8 @@ _And... last but not least_
 _If you are brave enough to fight against my spaghetti code..._
 
 **Debug options**
-Along the match it is possible to show some useful debug informations. Press “D” key to enter debug mode. There are 10 levels of debug mode with even further displayed informations, press again “D” key to show these informations.
+Along the match it is possible to show some useful debug informations.
+> Press “D” key to enter debug mode. There are 10 levels of debug mode with even further displayed informations, press again “D” key to show these informations.
 
 **How may I add a team?**
 I will explain it later.
@@ -82,7 +83,7 @@ I will explain it later.
 **How does tactic works?**
 
 **Where data are stored?**
-All data (teams, players, tactics, behaviour) are stored in plain text files into the “/data” path.
+All data (teams, players, tactics, behaviour) are stored in plain text files into the “/_data” path.
 
 **I wish to know more about data structures of this game…**
 You’re really a brave! 
