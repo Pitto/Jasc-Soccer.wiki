@@ -69,7 +69,7 @@ _And... last but not least_
 # Developer Guide
 _If you are brave enough to fight against my spaghetti code..._
 
-**Debug options**
+### Debug options
 Along the match it is possible to show some useful debug informations.
 > Press “D” key to enter debug mode. There are 10 levels of debug mode with even further displayed informations, press again “D” key to show these informations.
 
@@ -78,13 +78,13 @@ I will explain it later.
 
 **How may I change resolution?**
 Screensize selector: until now could be changed only at compile time from const.bi file:
-`const SCREEN_W as Integer = 640`
-`const SCREEN_H as Integer = 480`
+> const SCREEN_W as Integer = 640
+> const SCREEN_H as Integer = 480
 
 **How may I add a custom kit?**
+I will explain it later.
 
 **How does the player’s behaviour works?**
-
 Jasc has a basilar form of AI, based upon tactic and pre-computed player's behaviour.
 **The behaviour has effect on the action that a player performs when has the ball**.
 There's a behaviour's pre-computed table ("_data/bhv.dat") based on the tile (from 0 to 35) where the player is over. For example, if the is in the X tile, has a choice of action to perform based upon a percentage (for example 15% pass to other player; 20% shoot on goal; 15% go ahead... and so on). At this moment –for debugging- some actions are disabled.
