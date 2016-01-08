@@ -38,7 +38,7 @@ O yeah! It’s possible to customize tactics. There are 10 tactic slot available
 Use arrow key to move the ball along the playfield, mouse wheel to select a player, and mouse & click to select a player position.
 > Use key from 0-9 to select a tactic slot to edit.
 > It is possible to copy & paste the whole team position (CTRL + C, CTRL + V).
-> It’s possible to save pressing CTRL + S (current tactic); CTRL + A (all tactics).
+> It’s possible to save pressing "S" (current tactic) or "A" (all tactics).
 Tactic name is not editable yet.
 
 ### Behaviour Editor
